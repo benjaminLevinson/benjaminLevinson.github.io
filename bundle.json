@@ -9618,12 +9618,12 @@
       "start": "2026-11-28T06:00:00.000Z",
       "end": "2026-12-29T06:00:00.000Z"
     },
-    "lastSuccess": "2026-11-28T15:01:47Z"
+    "lastSuccess": "2026-11-28T16:02:03Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-11-28T15:01:47Z",
-    "lastSuccess": "2026-11-28T15:01:47Z",
+    "lastAttempt": "2026-11-28T16:02:03Z",
+    "lastSuccess": "2026-11-28T16:02:03Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
