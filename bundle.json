@@ -9523,12 +9523,12 @@
       "start": "2026-11-28T06:00:00.000Z",
       "end": "2026-12-29T06:00:00.000Z"
     },
-    "lastSuccess": "2026-11-29T00:04:20Z"
+    "lastSuccess": "2026-11-29T01:04:36Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-11-29T00:04:20Z",
-    "lastSuccess": "2026-11-29T00:04:20Z",
+    "lastAttempt": "2026-11-29T01:04:36Z",
+    "lastSuccess": "2026-11-29T01:04:36Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
