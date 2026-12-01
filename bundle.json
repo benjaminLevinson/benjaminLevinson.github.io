@@ -9732,19 +9732,19 @@
       "start": "2026-11-30T06:00:00.000Z",
       "end": "2026-12-31T06:00:00.000Z"
     },
-    "lastSuccess": "2026-11-30T22:17:50Z"
+    "lastSuccess": "2026-12-01T00:18:23Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-11-30T23:18:06Z",
-    "lastSuccess": "2026-11-30T22:17:50Z",
-    "refreshStatus": "failed",
-    "error": "incomplete",
+    "lastAttempt": "2026-12-01T00:18:23Z",
+    "lastSuccess": "2026-12-01T00:18:23Z",
+    "refreshStatus": "ok",
+    "error": null,
     "coverage": {
       "start": "2026-11-30T06:00:00.000Z",
       "end": "2026-12-31T06:00:00.000Z"
     },
-    "sourceCount": 250,
+    "sourceCount": 246,
     "feedCount": 511,
     "staleAfterHours": 6
   },
