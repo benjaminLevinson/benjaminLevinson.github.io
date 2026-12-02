@@ -9922,19 +9922,19 @@
       "start": "2026-12-02T06:00:00.000Z",
       "end": "2027-01-03T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-02T11:28:29Z"
+    "lastSuccess": "2026-12-02T12:28:44Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-02T11:28:29Z",
-    "lastSuccess": "2026-12-02T11:28:29Z",
+    "lastAttempt": "2026-12-02T12:28:44Z",
+    "lastSuccess": "2026-12-02T12:28:44Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-02T06:00:00.000Z",
       "end": "2027-01-03T06:00:00.000Z"
     },
-    "sourceCount": 247,
+    "sourceCount": 246,
     "feedCount": 521,
     "staleAfterHours": 6
   },
