@@ -9922,12 +9922,12 @@
       "start": "2026-12-02T06:00:00.000Z",
       "end": "2027-01-03T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-02T15:29:30Z"
+    "lastSuccess": "2026-12-02T16:29:47Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-02T15:29:30Z",
-    "lastSuccess": "2026-12-02T15:29:30Z",
+    "lastAttempt": "2026-12-02T16:29:47Z",
+    "lastSuccess": "2026-12-02T16:29:47Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
