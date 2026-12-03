@@ -9770,19 +9770,19 @@
       "start": "2026-12-03T06:00:00.000Z",
       "end": "2027-01-04T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-03T17:36:39Z"
+    "lastSuccess": "2026-12-03T18:36:57Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-03T17:36:39Z",
-    "lastSuccess": "2026-12-03T17:36:39Z",
+    "lastAttempt": "2026-12-03T18:36:57Z",
+    "lastSuccess": "2026-12-03T18:36:57Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-03T06:00:00.000Z",
       "end": "2027-01-04T06:00:00.000Z"
     },
-    "sourceCount": 236,
+    "sourceCount": 234,
     "feedCount": 513,
     "staleAfterHours": 6
   },
