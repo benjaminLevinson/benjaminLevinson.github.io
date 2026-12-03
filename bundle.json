@@ -9736,7 +9736,7 @@
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-03T20:37:26Z",
+    "lastAttempt": "2026-12-03T21:37:35Z",
     "lastSuccess": "2026-12-03T19:37:16Z",
     "refreshStatus": "failed",
     "error": "schema_error",
