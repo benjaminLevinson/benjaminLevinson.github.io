@@ -8,6 +8,7 @@ import os
 import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 UTC = timezone.utc
 CATEGORIES = [1, 2, 4, 5, 8, 9, 10, 11, 16]
@@ -74,6 +75,26 @@ def validate_snapshot(s):
     return {**s, 'occurrences': rows}
 
 
+# Date-specific overrides confirmed on the official Central Austin hours page:
+# https://www.cruxclimbingcenter.com/central-austin/
+# These are not recurring rules and do not replace the source calendar.
+CENTRAL_HOLIDAY_HOURS = {
+    '2026-12-24': (0, 17),
+    '2026-12-25': (0, 0),
+    '2026-12-26': (10, 24),
+    '2026-12-31': (0, 19),
+    '2027-01-01': (10, 24),
+}
+CENTRAL_ZONE = ZoneInfo(SCOPE['timeZone'])
+HOLIDAY_REASON = 'Source marked cancelled'  # Keep the existing publisher-compatible schema.
+
+
+def starts_during_holiday_closure(event):
+    local = timestamp(event['start']).astimezone(CENTRAL_ZONE)
+    opening, closing = CENTRAL_HOLIDAY_HOURS.get(local.date().isoformat(), (0, 24))
+    return not opening <= local.hour < closing
+
+
 def reconcile(snapshot, previous=None, now=None):
     s = validate_snapshot(snapshot)
     now = now or datetime.now(UTC)
@@ -85,14 +106,18 @@ def reconcile(snapshot, previous=None, now=None):
     start, end = timestamp(s['windowStart']), timestamp(s['windowEnd'])
     incoming = {str(x['id']): x for x in s['occurrences']}
     eligible = {k for k,v in old.items() if v['event']['status'] == 'active'
-                and max(start, now) <= timestamp(v['event']['start']) < end}
+                and max(start, now) <= timestamp(v['event']['start']) < end
+                and not starts_during_holiday_closure(v['event'])}
     missing = eligible-incoming.keys()
     if len(missing) >= 10 and len(missing) > len(eligible)*0.25:
         raise ValueError('mass_removal')
     for key, event in incoming.items():
         prev = old.get(key)
-        fingerprint = digest(event)
         reason = 'Source marked cancelled' if event['status'] == 'cancelled' else None
+        if reason is None and starts_during_holiday_closure(event):
+            event = {**event, 'status': 'cancelled'}
+            reason = HOLIDAY_REASON
+        fingerprint = digest(event)
         changed = not prev or prev['fingerprint'] != fingerprint or prev.get('cancellationReason') != reason
         old[key] = {'event': event, 'fingerprint': fingerprint,
                     'sequence': prev['sequence'] + int(changed) if prev else 0,
@@ -115,6 +140,12 @@ def reconcile(snapshot, previous=None, now=None):
             record['cancellationReason'] = 'No longer listed in two complete source snapshots; verify with Crux'
     for key in list(old):
         record = old[key]
+        if record['event']['status'] == 'active' and starts_during_holiday_closure(record['event']):
+            record['event']['status'] = 'cancelled'
+            record['fingerprint'] = digest(record['event'])
+            record['sequence'] += 1
+            record['modified'] = iso(now)
+            record['cancellationReason'] = HOLIDAY_REASON
         retention = 90 if record['event']['status'] == 'cancelled' else 30
         if timestamp(record['event']['end']) < now-timedelta(days=retention):
             del old[key]

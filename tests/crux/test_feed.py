@@ -93,3 +93,18 @@ class FeedTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'calendar_integrity'):validate_bundle(b)
 
 if __name__=='__main__':unittest.main()
+
+class HolidayHoursTests(unittest.TestCase):
+    def test_christmas_cancellations_stay_stable_and_year_specific(self):
+        from feed import starts_during_holiday_closure
+        now=datetime(2026,12,4,14,tzinfo=UTC)
+        closing=row(1,'2026-12-24T23:00:00Z','2026-12-25T00:00:00Z')
+        before=row(2,'2026-12-24T22:00:00Z','2026-12-24T22:30:00Z')
+        closed=row(3,'2026-12-25T18:00:00Z','2026-12-25T19:00:00Z')
+        self.assertFalse(starts_during_holiday_closure({'start':'2027-12-25T18:00:00Z'}))
+        s=snapshot([closing,before,closed],now)
+        s.update(windowStart='2026-12-04T06:00:00Z',windowEnd='2027-01-04T06:00:00Z')
+        a=reconcile(s,now=now)
+        b=reconcile(s,a,now=now+timedelta(minutes=30))
+        self.assertEqual(a['calendar'],b['calendar'])
+        self.assertEqual([a['state']['events'][str(i)]['event']['status'] for i in (1,2,3)],['cancelled','active','cancelled'])

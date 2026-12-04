@@ -23,10 +23,37 @@ function selected(u){
  const ids=u.searchParams.getAll('categoryId').flatMap(s=>s.split(',').map(Number)).sort((a,b)=>a-b);
  return u.searchParams.get('locationId')==='2'&&JSON.stringify(ids)===JSON.stringify(IDS);
 }
+const localDay=new Intl.DateTimeFormat('en-CA',{timeZone:SCOPE.timeZone,year:'numeric',month:'2-digit',day:'2-digit'});
+const monthYear=new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'long',year:'numeric'});
+const dayMonth=new Intl.DateTimeFormat('en-US',{timeZone:'UTC',month:'long',day:'numeric',year:'numeric'});
+function targetDates(now=new Date()){
+ const first=localDay.format(now), lastDate=new Date(first+'T12:00:00Z');
+ lastDate.setUTCDate(lastDate.getUTCDate()+30);
+ return [first,lastDate.toISOString().slice(0,10)];
+}
+async function selectDates(frame,[first,last]){
+ const label=/^(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) [0-9]{1,2}(?:.*)?$/;
+ await frame.getByRole('button',{name:label}).click();
+ for(const iso of [first,last]){
+  const date=new Date(iso+'T12:00:00Z'), day=date.getUTCDate();
+  const suffix=day%100>=11&&day%100<=13?'th':({1:'st',2:'nd',3:'rd'}[day%10]||'th');
+  const name=dayMonth.format(date).replace(String(day)+',',day+suffix+',');
+  const group=frame.getByRole('rowgroup',{name:'Month '+monthYear.format(date).replace(' ', ', '),exact:true});
+  let prior=await group.count();
+  for(let i=0;!prior&&i<2;i++){
+   await frame.getByRole('button',{name:'Next Month',exact:true}).click();
+   prior=await group.count();
+  }
+  await group.getByRole('gridcell',{name:new RegExp(name+'$')}).click();
+ }
+ await frame.getByRole('button',{name:'Save',exact:true}).click();
+}
 class Pages {
- constructor(){this.pages=new Map();this.window=null;this.totals=null;}
+ constructor(dates=null){this.dates=dates;this.pages=new Map();this.window=null;this.totals=null;}
  add(u,data){
   if(!selected(u))return;
+  const window=[instant(u.searchParams.get('startDT')),new Date(Date.parse(instant(u.searchParams.get('endDT')))+1).toISOString()];
+  if(this.dates&&JSON.stringify([localDay.format(new Date(window[0])),localDay.format(new Date(Date.parse(window[1])-1))])!==JSON.stringify(this.dates))return;
   const p=data.pagination;
   requireThat(p&&['page','pageSize','rowCount','pageCount'].every(k=>Number.isSafeInteger(p[k])));
   requireThat(p.pageSize===50&&p.pageCount>=1&&p.pageCount<=100&&p.page>=1&&p.page<=p.pageCount&&p.rowCount>0,'unexpected_empty');
@@ -34,7 +61,6 @@ class Pages {
   requireThat(Array.isArray(data.calEvents)&&data.calEvents.length===0&&Array.isArray(data.bookings));
   requireThat(p.pageCount===Math.ceil(p.rowCount/p.pageSize));
   requireThat(data.bookings.length===(p.page<p.pageCount?p.pageSize:p.rowCount-p.pageSize*(p.pageCount-1)),'incomplete');
-  const window=[instant(u.searchParams.get('startDT')),new Date(Date.parse(instant(u.searchParams.get('endDT')))+1).toISOString()];
   const totals=[p.rowCount,p.pageCount];
   if(this.window)requireThat(JSON.stringify(this.window)===JSON.stringify(window)&&JSON.stringify(this.totals)===JSON.stringify(totals),'incomplete');
   this.window=window;this.totals=totals;
@@ -57,7 +83,7 @@ async function collect(){
  const browser=await chromium.launch({headless:false,executablePath:process.env.CHROME_PATH||'/usr/bin/google-chrome',chromiumSandbox:true});
  const context=await browser.newContext({timezoneId:'America/Chicago'});
  const page=await context.newPage();page.setDefaultTimeout(30000);
- const pages=new Pages(),pending=new Set();let error=null,locationVerified=false,categoriesVerified=false;
+ const dates=targetDates(), pages=new Pages(dates),pending=new Set();let error=null,locationVerified=false,categoriesVerified=false;
  let rejectSource;const sourceFailed=new Promise((_,reject)=>{rejectSource=reject;});sourceFailed.catch(()=>{});
  function fail(code){if(!error){error=new SourceError(code);rejectSource(error);}}
  page.on('response',response=>{
@@ -104,6 +130,7 @@ async function collect(){
    await drain();
    const text=await frame.locator('body').innerText();
    if(/confirm.*human|verify.*human|complete the security check|access denied/i.test(text))throw new SourceError('captcha');
+   phase='date_select';await selectDates(frame,dates);await drain();
    phase='category_select';await frame.getByRole('button',{name:'Events',exact:true}).click();
    await frame.getByRole('button',{name:'Clear',exact:true}).click();
    for(const name of Object.values(CATEGORIES))await frame.getByRole('menuitem',{name:new RegExp('^'+name+'\\s*$')}).click();
@@ -111,9 +138,10 @@ async function collect(){
    await drain();
    phase='pagination';let unchanged=0,last=0;
    for(let attempt=0;attempt<100&&!pages.complete();attempt++){
-    await frame.getByRole('row').last().scrollIntoViewIfNeeded();
-    await frame.evaluate(()=>window.scrollTo(0,document.body.scrollHeight));
-    await page.evaluate(()=>window.scrollTo(0,document.body.scrollHeight));
+    const lastRow=frame.getByRole('row').last();
+    await lastRow.scrollIntoViewIfNeeded();
+    const box=await lastRow.boundingBox();
+    if(box){await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.wheel(0,900);}
     await drain();
     unchanged=pages.pages.size===last?unchanged+1:0;last=pages.pages.size;
     if(unchanged>=5)throw new SourceError('incomplete');
@@ -129,5 +157,5 @@ async function main(){
  try{const snapshot=await collect();fs.mkdirSync(path.dirname(output),{recursive:true});fs.writeFileSync(output+'.tmp',JSON.stringify(snapshot,null,2)+'\n');fs.renameSync(output+'.tmp',output);console.log(JSON.stringify({result:'ok',count:snapshot.occurrences.length,pages:snapshot.pagination.pageCount,windowStart:snapshot.windowStart,windowEnd:snapshot.windowEnd}));}
  catch(e){const code=e instanceof SourceError?e.code:(e.name==='TimeoutError'?'timeout':'browser_error');console.log(JSON.stringify({result:'failed',error:code,phase}));process.exitCode=2;}
 }
-module.exports={normalize,Pages,SCOPE,SourceError};
+module.exports={normalize,Pages,SCOPE,SourceError,targetDates};
 if(require.main===module)main();
