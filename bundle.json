@@ -9736,10 +9736,10 @@
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-04T05:38:40Z",
+    "lastAttempt": "2026-12-04T06:38:49Z",
     "lastSuccess": "2026-12-03T19:37:16Z",
     "refreshStatus": "failed",
-    "error": "unexpected_empty",
+    "error": "schema_error",
     "coverage": {
       "start": "2026-12-03T06:00:00.000Z",
       "end": "2027-01-04T06:00:00.000Z"
