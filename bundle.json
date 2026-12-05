@@ -9656,12 +9656,12 @@
       "start": "2026-12-05T06:00:00.000Z",
       "end": "2027-01-05T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-05T15:18:56Z"
+    "lastSuccess": "2026-12-05T16:19:14Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-05T15:18:56Z",
-    "lastSuccess": "2026-12-05T15:18:56Z",
+    "lastAttempt": "2026-12-05T16:19:14Z",
+    "lastSuccess": "2026-12-05T16:19:14Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
