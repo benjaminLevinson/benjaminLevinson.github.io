@@ -9903,12 +9903,12 @@
       "start": "2026-12-08T06:00:00.000Z",
       "end": "2027-01-08T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-08T20:42:02Z"
+    "lastSuccess": "2026-12-08T21:42:18Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-08T20:42:02Z",
-    "lastSuccess": "2026-12-08T20:42:02Z",
+    "lastAttempt": "2026-12-08T21:42:18Z",
+    "lastSuccess": "2026-12-08T21:42:18Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
