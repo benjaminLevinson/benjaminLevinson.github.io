@@ -9789,12 +9789,12 @@
       "start": "2026-12-10T06:00:00.000Z",
       "end": "2027-01-10T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-10T19:20:32Z"
+    "lastSuccess": "2026-12-10T20:20:49Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-10T19:20:32Z",
-    "lastSuccess": "2026-12-10T19:20:32Z",
+    "lastAttempt": "2026-12-10T20:20:49Z",
+    "lastSuccess": "2026-12-10T20:20:49Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
