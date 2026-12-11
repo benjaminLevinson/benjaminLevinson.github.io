@@ -9751,12 +9751,12 @@
       "start": "2026-12-11T06:00:00.000Z",
       "end": "2027-01-11T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-11T14:26:11Z"
+    "lastSuccess": "2026-12-11T15:26:28Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-11T14:26:11Z",
-    "lastSuccess": "2026-12-11T14:26:11Z",
+    "lastAttempt": "2026-12-11T15:26:28Z",
+    "lastSuccess": "2026-12-11T15:26:28Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
