@@ -9713,12 +9713,12 @@
       "start": "2026-12-12T06:00:00.000Z",
       "end": "2027-01-12T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-12T14:33:28Z"
+    "lastSuccess": "2026-12-12T15:33:46Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-12T14:33:28Z",
-    "lastSuccess": "2026-12-12T14:33:28Z",
+    "lastAttempt": "2026-12-12T15:33:46Z",
+    "lastSuccess": "2026-12-12T15:33:46Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
