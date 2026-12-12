@@ -66,10 +66,10 @@
     "lastSuccess": "2026-12-11T21:34:32Z"
   },
   "status": {
-    "lastAttempt": "2026-12-11T21:34:32Z",
+    "lastAttempt": "2026-12-12T03:39:50Z",
     "lastSuccess": "2026-12-11T21:34:32Z",
-    "refreshStatus": "ok",
-    "error": null,
+    "refreshStatus": "failed",
+    "error": "source_http",
     "sourceCount": 1,
     "feedCount": 3,
     "pagesChecked": 57,
