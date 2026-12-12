@@ -63,13 +63,13 @@
         "removalReason": null
       }
     },
-    "lastSuccess": "2026-12-11T21:34:32Z"
+    "lastSuccess": "2026-12-12T09:49:30Z"
   },
   "status": {
-    "lastAttempt": "2026-12-12T03:39:50Z",
-    "lastSuccess": "2026-12-11T21:34:32Z",
-    "refreshStatus": "failed",
-    "error": "source_http",
+    "lastAttempt": "2026-12-12T09:49:30Z",
+    "lastSuccess": "2026-12-12T09:49:30Z",
+    "refreshStatus": "ok",
+    "error": null,
     "sourceCount": 1,
     "feedCount": 3,
     "pagesChecked": 57,
