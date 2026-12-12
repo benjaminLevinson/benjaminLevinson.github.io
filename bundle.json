@@ -9675,12 +9675,12 @@
       "start": "2026-12-12T06:00:00.000Z",
       "end": "2027-01-12T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-12T21:35:32Z"
+    "lastSuccess": "2026-12-12T22:35:49Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-12T21:35:32Z",
-    "lastSuccess": "2026-12-12T21:35:32Z",
+    "lastAttempt": "2026-12-12T22:35:49Z",
+    "lastSuccess": "2026-12-12T22:35:49Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
