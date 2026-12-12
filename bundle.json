@@ -9580,12 +9580,12 @@
       "start": "2026-12-11T06:00:00.000Z",
       "end": "2027-01-11T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-12T01:29:27Z"
+    "lastSuccess": "2026-12-12T02:29:46Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-12T01:29:27Z",
-    "lastSuccess": "2026-12-12T01:29:27Z",
+    "lastAttempt": "2026-12-12T02:29:46Z",
+    "lastSuccess": "2026-12-12T02:29:46Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
