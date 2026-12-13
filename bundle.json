@@ -63,11 +63,11 @@
         "removalReason": null
       }
     },
-    "lastSuccess": "2026-12-13T16:36:01Z"
+    "lastSuccess": "2026-12-13T22:45:11Z"
   },
   "status": {
-    "lastAttempt": "2026-12-13T16:36:01Z",
-    "lastSuccess": "2026-12-13T16:36:01Z",
+    "lastAttempt": "2026-12-13T22:45:11Z",
+    "lastSuccess": "2026-12-13T22:45:11Z",
     "refreshStatus": "ok",
     "error": null,
     "sourceCount": 1,
