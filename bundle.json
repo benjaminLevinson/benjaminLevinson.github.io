@@ -9561,12 +9561,12 @@
       "start": "2026-12-12T06:00:00.000Z",
       "end": "2027-01-12T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-13T03:37:19Z"
+    "lastSuccess": "2026-12-13T04:37:38Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-13T03:37:19Z",
-    "lastSuccess": "2026-12-13T03:37:19Z",
+    "lastAttempt": "2026-12-13T04:37:38Z",
+    "lastSuccess": "2026-12-13T04:37:38Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
