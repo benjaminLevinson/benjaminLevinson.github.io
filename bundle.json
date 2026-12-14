@@ -9827,12 +9827,12 @@
       "start": "2026-12-14T06:00:00.000Z",
       "end": "2027-01-14T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-14T18:49:20Z"
+    "lastSuccess": "2026-12-14T19:49:37Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-14T18:49:20Z",
-    "lastSuccess": "2026-12-14T18:49:20Z",
+    "lastAttempt": "2026-12-14T19:49:37Z",
+    "lastSuccess": "2026-12-14T19:49:37Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
