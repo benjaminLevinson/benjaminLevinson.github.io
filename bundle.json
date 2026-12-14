@@ -6777,9 +6777,9 @@
         "sequence": 0,
         "created": "2026-11-24T06:32:14Z",
         "modified": "2026-11-24T06:32:14Z",
-        "missingSince": null,
-        "missingCount": 0,
-        "lastMissingCheck": null,
+        "missingSince": "2026-12-14T14:48:10Z",
+        "missingCount": 1,
+        "lastMissingCheck": "2026-12-14T14:48:10Z",
         "cancellationReason": null
       },
       "111628": {
@@ -9865,19 +9865,19 @@
       "start": "2026-12-14T06:00:00.000Z",
       "end": "2027-01-14T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-14T13:47:51Z"
+    "lastSuccess": "2026-12-14T14:48:10Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-14T13:47:51Z",
-    "lastSuccess": "2026-12-14T13:47:51Z",
+    "lastAttempt": "2026-12-14T14:48:10Z",
+    "lastSuccess": "2026-12-14T14:48:10Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-14T06:00:00.000Z",
       "end": "2027-01-14T06:00:00.000Z"
     },
-    "sourceCount": 253,
+    "sourceCount": 242,
     "feedCount": 518,
     "staleAfterHours": 6
   },
