@@ -9979,12 +9979,12 @@
       "start": "2026-12-15T06:00:00.000Z",
       "end": "2027-01-15T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-15T21:57:06Z"
+    "lastSuccess": "2026-12-15T22:57:24Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-15T21:57:06Z",
-    "lastSuccess": "2026-12-15T21:57:06Z",
+    "lastAttempt": "2026-12-15T22:57:24Z",
+    "lastSuccess": "2026-12-15T22:57:24Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
