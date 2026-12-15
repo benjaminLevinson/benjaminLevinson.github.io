@@ -10036,19 +10036,19 @@
       "start": "2026-12-15T06:00:00.000Z",
       "end": "2027-01-15T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-15T12:54:30Z"
+    "lastSuccess": "2026-12-15T13:54:48Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-15T12:54:30Z",
-    "lastSuccess": "2026-12-15T12:54:30Z",
+    "lastAttempt": "2026-12-15T13:54:48Z",
+    "lastSuccess": "2026-12-15T13:54:48Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-15T06:00:00.000Z",
       "end": "2027-01-15T06:00:00.000Z"
     },
-    "sourceCount": 243,
+    "sourceCount": 241,
     "feedCount": 527,
     "staleAfterHours": 6
   },
