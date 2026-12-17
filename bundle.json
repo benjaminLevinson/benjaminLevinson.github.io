@@ -9941,19 +9941,19 @@
       "start": "2026-12-17T06:00:00.000Z",
       "end": "2027-01-17T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-17T12:08:27Z"
+    "lastSuccess": "2026-12-17T13:08:44Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-17T12:08:27Z",
-    "lastSuccess": "2026-12-17T12:08:27Z",
+    "lastAttempt": "2026-12-17T13:08:44Z",
+    "lastSuccess": "2026-12-17T13:08:44Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-17T06:00:00.000Z",
       "end": "2027-01-17T06:00:00.000Z"
     },
-    "sourceCount": 230,
+    "sourceCount": 228,
     "feedCount": 522,
     "staleAfterHours": 6
   },
