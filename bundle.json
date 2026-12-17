@@ -9941,12 +9941,12 @@
       "start": "2026-12-17T06:00:00.000Z",
       "end": "2027-01-17T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-17T08:07:17Z"
+    "lastSuccess": "2026-12-17T09:07:34Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-17T08:07:17Z",
-    "lastSuccess": "2026-12-17T08:07:17Z",
+    "lastAttempt": "2026-12-17T09:07:34Z",
+    "lastSuccess": "2026-12-17T09:07:34Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
