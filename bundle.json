@@ -9865,19 +9865,19 @@
       "start": "2026-12-17T06:00:00.000Z",
       "end": "2027-01-17T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-17T23:11:43Z"
+    "lastSuccess": "2026-12-18T00:12:00Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-17T23:11:43Z",
-    "lastSuccess": "2026-12-17T23:11:43Z",
+    "lastAttempt": "2026-12-18T00:12:00Z",
+    "lastSuccess": "2026-12-18T00:12:00Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-17T06:00:00.000Z",
       "end": "2027-01-17T06:00:00.000Z"
     },
-    "sourceCount": 226,
+    "sourceCount": 224,
     "feedCount": 518,
     "staleAfterHours": 6
   },
