@@ -9793,10 +9793,10 @@
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-18T17:16:58Z",
+    "lastAttempt": "2026-12-18T18:17:16Z",
     "lastSuccess": "2026-12-18T17:16:58Z",
-    "refreshStatus": "ok",
-    "error": null,
+    "refreshStatus": "failed",
+    "error": "incomplete",
     "coverage": {
       "start": "2026-12-18T06:00:00.000Z",
       "end": "2027-01-18T06:00:00.000Z"
