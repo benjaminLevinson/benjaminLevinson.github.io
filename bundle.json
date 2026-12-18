@@ -9846,12 +9846,12 @@
       "start": "2026-12-18T06:00:00.000Z",
       "end": "2027-01-18T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-18T10:14:59Z"
+    "lastSuccess": "2026-12-18T11:15:16Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-18T10:14:59Z",
-    "lastSuccess": "2026-12-18T10:14:59Z",
+    "lastAttempt": "2026-12-18T11:15:16Z",
+    "lastSuccess": "2026-12-18T11:15:16Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
