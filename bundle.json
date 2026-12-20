@@ -9694,12 +9694,12 @@
       "start": "2026-12-19T06:00:00.000Z",
       "end": "2027-01-19T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-20T01:26:38Z"
+    "lastSuccess": "2026-12-20T02:26:55Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-20T01:26:38Z",
-    "lastSuccess": "2026-12-20T01:26:38Z",
+    "lastAttempt": "2026-12-20T02:26:55Z",
+    "lastSuccess": "2026-12-20T02:26:55Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
