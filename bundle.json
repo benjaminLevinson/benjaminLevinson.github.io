@@ -9865,12 +9865,12 @@
       "start": "2026-12-20T06:00:00.000Z",
       "end": "2027-01-20T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-20T11:29:36Z"
+    "lastSuccess": "2026-12-20T12:29:54Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-20T11:29:36Z",
-    "lastSuccess": "2026-12-20T11:29:36Z",
+    "lastAttempt": "2026-12-20T12:29:54Z",
+    "lastSuccess": "2026-12-20T12:29:54Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
