@@ -6625,9 +6625,9 @@
         "sequence": 0,
         "created": "2026-11-30T06:13:02Z",
         "modified": "2026-11-30T06:13:02Z",
-        "missingSince": null,
-        "missingCount": 0,
-        "lastMissingCheck": null,
+        "missingSince": "2026-12-21T14:37:41Z",
+        "missingCount": 1,
+        "lastMissingCheck": "2026-12-21T14:37:41Z",
         "cancellationReason": null
       },
       "111934": {
@@ -6815,9 +6815,9 @@
         "sequence": 0,
         "created": "2026-12-01T06:20:06Z",
         "modified": "2026-12-01T06:20:06Z",
-        "missingSince": null,
-        "missingCount": 0,
-        "lastMissingCheck": null,
+        "missingSince": "2026-12-21T14:37:41Z",
+        "missingCount": 1,
+        "lastMissingCheck": "2026-12-21T14:37:41Z",
         "cancellationReason": null
       },
       "111975": {
@@ -6834,9 +6834,9 @@
         "sequence": 0,
         "created": "2026-12-01T06:20:06Z",
         "modified": "2026-12-01T06:20:06Z",
-        "missingSince": null,
-        "missingCount": 0,
-        "lastMissingCheck": null,
+        "missingSince": "2026-12-21T14:37:41Z",
+        "missingCount": 1,
+        "lastMissingCheck": "2026-12-21T14:37:41Z",
         "cancellationReason": null
       },
       "111994": {
@@ -6853,9 +6853,9 @@
         "sequence": 0,
         "created": "2026-12-01T06:20:06Z",
         "modified": "2026-12-01T06:20:06Z",
-        "missingSince": null,
-        "missingCount": 0,
-        "lastMissingCheck": null,
+        "missingSince": "2026-12-21T14:37:41Z",
+        "missingCount": 1,
+        "lastMissingCheck": "2026-12-21T14:37:41Z",
         "cancellationReason": null
       },
       "108899": {
@@ -9960,19 +9960,19 @@
       "start": "2026-12-21T06:00:00.000Z",
       "end": "2027-01-21T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-21T13:37:22Z"
+    "lastSuccess": "2026-12-21T14:37:41Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-21T13:37:22Z",
-    "lastSuccess": "2026-12-21T13:37:22Z",
+    "lastAttempt": "2026-12-21T14:37:41Z",
+    "lastSuccess": "2026-12-21T14:37:41Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-21T06:00:00.000Z",
       "end": "2027-01-21T06:00:00.000Z"
     },
-    "sourceCount": 246,
+    "sourceCount": 240,
     "feedCount": 523,
     "staleAfterHours": 6
   },
