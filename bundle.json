@@ -9960,12 +9960,12 @@
       "start": "2026-12-21T06:00:00.000Z",
       "end": "2027-01-21T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-21T06:35:13Z"
+    "lastSuccess": "2026-12-21T07:35:34Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-21T06:35:13Z",
-    "lastSuccess": "2026-12-21T06:35:13Z",
+    "lastAttempt": "2026-12-21T07:35:34Z",
+    "lastSuccess": "2026-12-21T07:35:34Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
