@@ -10017,12 +10017,12 @@
       "start": "2026-12-22T06:00:00.000Z",
       "end": "2027-01-22T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-22T20:46:33Z"
+    "lastSuccess": "2026-12-22T21:46:50Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-22T20:46:33Z",
-    "lastSuccess": "2026-12-22T20:46:33Z",
+    "lastAttempt": "2026-12-22T21:46:50Z",
+    "lastSuccess": "2026-12-22T21:46:50Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
