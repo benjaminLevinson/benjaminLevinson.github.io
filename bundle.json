@@ -9808,12 +9808,12 @@
       "start": "2026-12-24T06:00:00.000Z",
       "end": "2027-01-24T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-25T03:02:40Z"
+    "lastSuccess": "2026-12-25T04:02:58Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-25T03:02:40Z",
-    "lastSuccess": "2026-12-25T03:02:40Z",
+    "lastAttempt": "2026-12-25T04:02:58Z",
+    "lastSuccess": "2026-12-25T04:02:58Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
