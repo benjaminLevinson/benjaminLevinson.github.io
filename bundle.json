@@ -9732,12 +9732,12 @@
       "start": "2026-12-25T06:00:00.000Z",
       "end": "2027-01-25T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-26T01:09:19Z"
+    "lastSuccess": "2026-12-26T02:09:36Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-26T01:09:19Z",
-    "lastSuccess": "2026-12-26T01:09:19Z",
+    "lastAttempt": "2026-12-26T02:09:36Z",
+    "lastSuccess": "2026-12-26T02:09:36Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
