@@ -10021,10 +10021,10 @@
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-28T05:24:48Z",
+    "lastAttempt": "2026-12-28T06:25:08Z",
     "lastSuccess": "2026-12-28T05:24:48Z",
-    "refreshStatus": "ok",
-    "error": null,
+    "refreshStatus": "failed",
+    "error": "incomplete",
     "coverage": {
       "start": "2026-12-27T06:00:00.000Z",
       "end": "2027-01-27T06:00:00.000Z"
