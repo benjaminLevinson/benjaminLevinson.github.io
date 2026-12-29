@@ -10188,12 +10188,12 @@
       "start": "2026-12-28T06:00:00.000Z",
       "end": "2027-01-28T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-29T03:31:27Z"
+    "lastSuccess": "2026-12-29T04:31:44Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-29T03:31:27Z",
-    "lastSuccess": "2026-12-29T03:31:27Z",
+    "lastAttempt": "2026-12-29T04:31:44Z",
+    "lastSuccess": "2026-12-29T04:31:44Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
