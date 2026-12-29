@@ -10188,19 +10188,19 @@
       "start": "2026-12-28T06:00:00.000Z",
       "end": "2027-01-28T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-28T23:30:19Z"
+    "lastSuccess": "2026-12-29T00:30:36Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-28T23:30:19Z",
-    "lastSuccess": "2026-12-28T23:30:19Z",
+    "lastAttempt": "2026-12-29T00:30:36Z",
+    "lastSuccess": "2026-12-29T00:30:36Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-28T06:00:00.000Z",
       "end": "2027-01-28T06:00:00.000Z"
     },
-    "sourceCount": 242,
+    "sourceCount": 240,
     "feedCount": 535,
     "staleAfterHours": 6
   },
