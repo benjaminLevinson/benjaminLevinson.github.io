@@ -10416,12 +10416,12 @@
       "start": "2026-12-30T06:00:00.000Z",
       "end": "2027-01-30T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-30T07:39:50Z"
+    "lastSuccess": "2026-12-30T08:40:09Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-30T07:39:50Z",
-    "lastSuccess": "2026-12-30T07:39:50Z",
+    "lastAttempt": "2026-12-30T08:40:09Z",
+    "lastSuccess": "2026-12-30T08:40:09Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
