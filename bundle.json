@@ -10416,19 +10416,19 @@
       "start": "2026-12-30T06:00:00.000Z",
       "end": "2027-01-30T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-30T13:41:39Z"
+    "lastSuccess": "2026-12-30T14:41:57Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-30T13:41:39Z",
-    "lastSuccess": "2026-12-30T13:41:39Z",
+    "lastAttempt": "2026-12-30T14:41:57Z",
+    "lastSuccess": "2026-12-30T14:41:57Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-30T06:00:00.000Z",
       "end": "2027-01-30T06:00:00.000Z"
     },
-    "sourceCount": 242,
+    "sourceCount": 241,
     "feedCount": 547,
     "staleAfterHours": 6
   },
