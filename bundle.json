@@ -63,16 +63,16 @@
         "removalReason": null
       }
     },
-    "lastSuccess": "2026-12-30T01:06:57Z"
+    "lastSuccess": "2026-12-30T07:12:47Z"
   },
   "status": {
-    "lastAttempt": "2026-12-30T01:06:57Z",
-    "lastSuccess": "2026-12-30T01:06:57Z",
+    "lastAttempt": "2026-12-30T07:12:47Z",
+    "lastSuccess": "2026-12-30T07:12:47Z",
     "refreshStatus": "ok",
     "error": null,
     "sourceCount": 1,
     "feedCount": 3,
-    "pagesChecked": 37,
+    "pagesChecked": 34,
     "coverageStart": "2026-11-29",
     "coverageEnd": "2027-02-06",
     "staleAfterHours": 14
