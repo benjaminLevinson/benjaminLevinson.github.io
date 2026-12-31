@@ -10321,19 +10321,19 @@
       "start": "2026-12-31T06:00:00.000Z",
       "end": "2027-01-31T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-31T17:50:09Z"
+    "lastSuccess": "2026-12-31T18:50:27Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-31T17:50:09Z",
-    "lastSuccess": "2026-12-31T17:50:09Z",
+    "lastAttempt": "2026-12-31T18:50:27Z",
+    "lastSuccess": "2026-12-31T18:50:27Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
       "start": "2026-12-31T06:00:00.000Z",
       "end": "2027-01-31T06:00:00.000Z"
     },
-    "sourceCount": 231,
+    "sourceCount": 229,
     "feedCount": 542,
     "staleAfterHours": 6
   },
