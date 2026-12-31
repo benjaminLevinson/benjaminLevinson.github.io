@@ -10359,12 +10359,12 @@
       "start": "2026-12-31T06:00:00.000Z",
       "end": "2027-01-31T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-31T07:47:03Z"
+    "lastSuccess": "2026-12-31T08:47:21Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-31T07:47:03Z",
-    "lastSuccess": "2026-12-31T07:47:03Z",
+    "lastAttempt": "2026-12-31T08:47:21Z",
+    "lastSuccess": "2026-12-31T08:47:21Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
