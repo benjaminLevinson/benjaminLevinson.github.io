@@ -10302,12 +10302,12 @@
       "start": "2026-12-30T06:00:00.000Z",
       "end": "2027-01-30T06:00:00.000Z"
     },
-    "lastSuccess": "2026-12-31T04:46:09Z"
+    "lastSuccess": "2026-12-31T05:46:28Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2026-12-31T04:46:09Z",
-    "lastSuccess": "2026-12-31T04:46:09Z",
+    "lastAttempt": "2026-12-31T05:46:28Z",
+    "lastSuccess": "2026-12-31T05:46:28Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
