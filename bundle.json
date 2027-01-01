@@ -10169,12 +10169,12 @@
       "start": "2027-01-01T06:00:00.000Z",
       "end": "2027-02-01T06:00:00.000Z"
     },
-    "lastSuccess": "2027-01-01T19:57:54Z"
+    "lastSuccess": "2027-01-01T20:58:11Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2027-01-01T19:57:54Z",
-    "lastSuccess": "2027-01-01T19:57:54Z",
+    "lastAttempt": "2027-01-01T20:58:11Z",
+    "lastSuccess": "2027-01-01T20:58:11Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
