@@ -61,21 +61,41 @@
         "lastMissingCheck": null,
         "missingCount": 0,
         "removalReason": null
+      },
+      "a3Cjr0000014ZeXEAU": {
+        "event": {
+          "id": "a3Cjr0000014ZeXEAU",
+          "title": "SUGAR CANE ALLEY",
+          "start": "2027-02-23T01:00:00Z",
+          "end": "2027-02-23T02:43:00Z",
+          "source": "https://www.austinfilm.org/screening/sugar-cane-alley/",
+          "ticket": "https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instances/a3Cjr0000014ZeXEAU",
+          "location": "AFS Cinema, 6406 N IH-35 Suite 3100, Austin, TX, 78752",
+          "status": "active"
+        },
+        "fingerprint": "5e37e7b54709d9fdcf17a0355784d9d8b76c390b3bb8809d1adc91701d81a270",
+        "sequence": 0,
+        "created": "2027-01-01T08:02:09Z",
+        "modified": "2027-01-01T08:02:09Z",
+        "missingSince": null,
+        "lastMissingCheck": null,
+        "missingCount": 0,
+        "removalReason": null
       }
     },
-    "lastSuccess": "2027-01-01T01:53:38Z"
+    "lastSuccess": "2027-01-01T08:02:09Z"
   },
   "status": {
-    "lastAttempt": "2027-01-01T01:53:38Z",
-    "lastSuccess": "2027-01-01T01:53:38Z",
+    "lastAttempt": "2027-01-01T08:02:09Z",
+    "lastSuccess": "2027-01-01T08:02:09Z",
     "refreshStatus": "ok",
     "error": null,
-    "sourceCount": 1,
-    "feedCount": 3,
-    "pagesChecked": 34,
-    "coverageStart": "2026-11-29",
-    "coverageEnd": "2027-02-06",
+    "sourceCount": 2,
+    "feedCount": 4,
+    "pagesChecked": 50,
+    "coverageStart": "2026-12-27",
+    "coverageEnd": "2027-03-13",
     "staleAfterHours": 14
   },
-  "calendar": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//blev.dev//AFS Member Mondays//EN\r\nCALSCALE:GREGORIAN\r\nX-WR-CALNAME:AFS Member Mondays\r\nX-WR-TIMEZONE:America/Chicago\r\nREFRESH-INTERVAL;VALUE=DURATION:PT6H\r\nX-PUBLISHED-TTL:PT6H\r\nBEGIN:VEVENT\r\nUID:afs-a3CUQ00000ZjWvd2AF@blev.dev\r\nSEQUENCE:0\r\nDTSTAMP:20261105T232509Z\r\nCREATED:20261105T232509Z\r\nLAST-MODIFIED:20261105T232509Z\r\nDTSTART:20261117T010000Z\r\nDTEND:20261117T024100Z\r\nSUMMARY:AFS Member Monday: WHITE NIGHTS\r\nLOCATION:AFS Cinema\\, 6406 N IH-35 Suite 3100\\, Austin\\, TX\\, 78752\r\nURL:https://www.austinfilm.org/screening/white-nights/\r\nDESCRIPTION:Designated Member Monday. Free admission for AFS members\\; rese\r\n rve through AFS. Check the source for availability and changes. End time i\r\n s estimated from the film runtime\\; introductions and Q&A may extend it.\\n\r\n Tickets: https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instan\r\n ces/a3CUQ00000ZjWvd2AF\r\nSTATUS:CONFIRMED\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:afs-a3CUQ00000ZhGRy2AN@blev.dev\r\nSEQUENCE:0\r\nDTSTAMP:20261105T232509Z\r\nCREATED:20261105T232509Z\r\nLAST-MODIFIED:20261105T232509Z\r\nDTSTART:20261208T010000Z\r\nDTEND:20261208T020100Z\r\nSUMMARY:AFS Member Monday: JIMMY\r\nLOCATION:AFS Cinema\\, 6406 N IH-35 Suite 3100\\, Austin\\, TX\\, 78752\r\nURL:https://www.austinfilm.org/screening/jimmy/\r\nDESCRIPTION:Designated Member Monday. Free admission for AFS members\\; rese\r\n rve through AFS. Check the source for availability and changes. End time i\r\n s estimated from the film runtime\\; introductions and Q&A may extend it.\\n\r\n Tickets: https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instan\r\n ces/a3CUQ00000ZhGRy2AN\r\nSTATUS:CONFIRMED\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:afs-a3Cjr0000012MNFEA2@blev.dev\r\nSEQUENCE:0\r\nDTSTAMP:20261209T031505Z\r\nCREATED:20261209T031505Z\r\nLAST-MODIFIED:20261209T031505Z\r\nDTSTART:20270119T010000Z\r\nDTEND:20270119T025000Z\r\nSUMMARY:AFS Member Monday: END OF THE CENTURY: THE STORY OF THE RAMONES\r\nLOCATION:AFS Cinema\\, 6406 N IH-35 Suite 3100\\, Austin\\, TX\\, 78752\r\nURL:https://www.austinfilm.org/screening/end-of-the-century-the-story-of-th\r\n e-ramones/\r\nDESCRIPTION:Designated Member Monday. Free admission for AFS members\\; rese\r\n rve through AFS. Check the source for availability and changes. End time i\r\n s estimated from the film runtime\\; introductions and Q&A may extend it.\\n\r\n Tickets: https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instan\r\n ces/a3Cjr0000012MNFEA2\r\nSTATUS:CONFIRMED\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n"
+  "calendar": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//blev.dev//AFS Member Mondays//EN\r\nCALSCALE:GREGORIAN\r\nX-WR-CALNAME:AFS Member Mondays\r\nX-WR-TIMEZONE:America/Chicago\r\nREFRESH-INTERVAL;VALUE=DURATION:PT6H\r\nX-PUBLISHED-TTL:PT6H\r\nBEGIN:VEVENT\r\nUID:afs-a3CUQ00000ZjWvd2AF@blev.dev\r\nSEQUENCE:0\r\nDTSTAMP:20261105T232509Z\r\nCREATED:20261105T232509Z\r\nLAST-MODIFIED:20261105T232509Z\r\nDTSTART:20261117T010000Z\r\nDTEND:20261117T024100Z\r\nSUMMARY:AFS Member Monday: WHITE NIGHTS\r\nLOCATION:AFS Cinema\\, 6406 N IH-35 Suite 3100\\, Austin\\, TX\\, 78752\r\nURL:https://www.austinfilm.org/screening/white-nights/\r\nDESCRIPTION:Designated Member Monday. Free admission for AFS members\\; rese\r\n rve through AFS. Check the source for availability and changes. End time i\r\n s estimated from the film runtime\\; introductions and Q&A may extend it.\\n\r\n Tickets: https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instan\r\n ces/a3CUQ00000ZjWvd2AF\r\nSTATUS:CONFIRMED\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:afs-a3CUQ00000ZhGRy2AN@blev.dev\r\nSEQUENCE:0\r\nDTSTAMP:20261105T232509Z\r\nCREATED:20261105T232509Z\r\nLAST-MODIFIED:20261105T232509Z\r\nDTSTART:20261208T010000Z\r\nDTEND:20261208T020100Z\r\nSUMMARY:AFS Member Monday: JIMMY\r\nLOCATION:AFS Cinema\\, 6406 N IH-35 Suite 3100\\, Austin\\, TX\\, 78752\r\nURL:https://www.austinfilm.org/screening/jimmy/\r\nDESCRIPTION:Designated Member Monday. Free admission for AFS members\\; rese\r\n rve through AFS. Check the source for availability and changes. End time i\r\n s estimated from the film runtime\\; introductions and Q&A may extend it.\\n\r\n Tickets: https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instan\r\n ces/a3CUQ00000ZhGRy2AN\r\nSTATUS:CONFIRMED\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:afs-a3Cjr0000012MNFEA2@blev.dev\r\nSEQUENCE:0\r\nDTSTAMP:20261209T031505Z\r\nCREATED:20261209T031505Z\r\nLAST-MODIFIED:20261209T031505Z\r\nDTSTART:20270119T010000Z\r\nDTEND:20270119T025000Z\r\nSUMMARY:AFS Member Monday: END OF THE CENTURY: THE STORY OF THE RAMONES\r\nLOCATION:AFS Cinema\\, 6406 N IH-35 Suite 3100\\, Austin\\, TX\\, 78752\r\nURL:https://www.austinfilm.org/screening/end-of-the-century-the-story-of-th\r\n e-ramones/\r\nDESCRIPTION:Designated Member Monday. Free admission for AFS members\\; rese\r\n rve through AFS. Check the source for availability and changes. End time i\r\n s estimated from the film runtime\\; introductions and Q&A may extend it.\\n\r\n Tickets: https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instan\r\n ces/a3Cjr0000012MNFEA2\r\nSTATUS:CONFIRMED\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:afs-a3Cjr0000014ZeXEAU@blev.dev\r\nSEQUENCE:0\r\nDTSTAMP:20270101T080209Z\r\nCREATED:20270101T080209Z\r\nLAST-MODIFIED:20270101T080209Z\r\nDTSTART:20270223T010000Z\r\nDTEND:20270223T024300Z\r\nSUMMARY:AFS Member Monday: SUGAR CANE ALLEY\r\nLOCATION:AFS Cinema\\, 6406 N IH-35 Suite 3100\\, Austin\\, TX\\, 78752\r\nURL:https://www.austinfilm.org/screening/sugar-cane-alley/\r\nDESCRIPTION:Designated Member Monday. Free admission for AFS members\\; rese\r\n rve through AFS. Check the source for availability and changes. End time i\r\n s estimated from the film runtime\\; introductions and Q&A may extend it.\\n\r\n Tickets: https://austinfilmsociety.my.salesforce-sites.com/ticket/#/instan\r\n ces/a3Cjr0000014ZeXEAU\r\nSTATUS:CONFIRMED\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n"
 }
