@@ -10264,12 +10264,12 @@
       "start": "2027-01-01T06:00:00.000Z",
       "end": "2027-02-01T06:00:00.000Z"
     },
-    "lastSuccess": "2027-01-01T08:54:36Z"
+    "lastSuccess": "2027-01-01T09:54:56Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2027-01-01T08:54:36Z",
-    "lastSuccess": "2027-01-01T08:54:36Z",
+    "lastAttempt": "2027-01-01T09:54:56Z",
+    "lastSuccess": "2027-01-01T09:54:56Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
