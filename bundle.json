@@ -10207,12 +10207,12 @@
       "start": "2027-01-01T06:00:00.000Z",
       "end": "2027-02-01T06:00:00.000Z"
     },
-    "lastSuccess": "2027-01-01T15:56:46Z"
+    "lastSuccess": "2027-01-01T16:57:03Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2027-01-01T15:56:46Z",
-    "lastSuccess": "2027-01-01T15:56:46Z",
+    "lastAttempt": "2027-01-01T16:57:03Z",
+    "lastSuccess": "2027-01-01T16:57:03Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
