@@ -10245,12 +10245,12 @@
       "start": "2027-01-02T06:00:00.000Z",
       "end": "2027-02-02T06:00:00.000Z"
     },
-    "lastSuccess": "2027-01-02T09:01:55Z"
+    "lastSuccess": "2027-01-02T10:02:12Z"
   },
   "status": {
     "schemaVersion": 1,
-    "lastAttempt": "2027-01-02T09:01:55Z",
-    "lastSuccess": "2027-01-02T09:01:55Z",
+    "lastAttempt": "2027-01-02T10:02:12Z",
+    "lastSuccess": "2027-01-02T10:02:12Z",
     "refreshStatus": "ok",
     "error": null,
     "coverage": {
